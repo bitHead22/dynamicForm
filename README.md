@@ -14,7 +14,7 @@ A "Generative UI" tool where a user (like a marketing manager) simply types a na
 
 - **Frontend Framework**: [React 18](https://react.dev/) powered by [Vite](https://vitejs.dev/)
 - **Styling**: [Tailwind CSS v3](https://tailwindcss.com/)
-- **AI Integration**: [Google Gemini API](https://aistudio.google.com/) (`gemini-2.0-flash` model)
+- **AI Integration**: [Google Gemini API](https://aistudio.google.com/) (`gemini-3.5-flash` model)
 
 ## 💻 Getting Started (Local Development)
 
